@@ -21,10 +21,78 @@ gdjs.Escena_32sin_32t_237tuloCode.GDTextoFinObjects2= [];
 gdjs.Escena_32sin_32t_237tuloCode.GDTextoFinObjects3= [];
 gdjs.Escena_32sin_32t_237tuloCode.GDTextoFinObjects4= [];
 gdjs.Escena_32sin_32t_237tuloCode.GDTextoFinObjects5= [];
+gdjs.Escena_32sin_32t_237tuloCode.GDFondoMaderaObjects1= [];
+gdjs.Escena_32sin_32t_237tuloCode.GDFondoMaderaObjects2= [];
+gdjs.Escena_32sin_32t_237tuloCode.GDFondoMaderaObjects3= [];
+gdjs.Escena_32sin_32t_237tuloCode.GDFondoMaderaObjects4= [];
+gdjs.Escena_32sin_32t_237tuloCode.GDFondoMaderaObjects5= [];
+gdjs.Escena_32sin_32t_237tuloCode.GDFondoSalsaObjects1= [];
+gdjs.Escena_32sin_32t_237tuloCode.GDFondoSalsaObjects2= [];
+gdjs.Escena_32sin_32t_237tuloCode.GDFondoSalsaObjects3= [];
+gdjs.Escena_32sin_32t_237tuloCode.GDFondoSalsaObjects4= [];
+gdjs.Escena_32sin_32t_237tuloCode.GDFondoSalsaObjects5= [];
+gdjs.Escena_32sin_32t_237tuloCode.GDFondoSalsaClaroObjects1= [];
+gdjs.Escena_32sin_32t_237tuloCode.GDFondoSalsaClaroObjects2= [];
+gdjs.Escena_32sin_32t_237tuloCode.GDFondoSalsaClaroObjects3= [];
+gdjs.Escena_32sin_32t_237tuloCode.GDFondoSalsaClaroObjects4= [];
+gdjs.Escena_32sin_32t_237tuloCode.GDFondoSalsaClaroObjects5= [];
+gdjs.Escena_32sin_32t_237tuloCode.GDmarkerObjects1= [];
+gdjs.Escena_32sin_32t_237tuloCode.GDmarkerObjects2= [];
+gdjs.Escena_32sin_32t_237tuloCode.GDmarkerObjects3= [];
+gdjs.Escena_32sin_32t_237tuloCode.GDmarkerObjects4= [];
+gdjs.Escena_32sin_32t_237tuloCode.GDmarkerObjects5= [];
 
 
 gdjs.Escena_32sin_32t_237tuloCode.mapOfGDgdjs_9546Escena_959532sin_959532t_9595237tuloCode_9546GDmayoObjects2Objects = Hashtable.newFrom({"mayo": gdjs.Escena_32sin_32t_237tuloCode.GDmayoObjects2});
+gdjs.Escena_32sin_32t_237tuloCode.mapOfGDgdjs_9546Escena_959532sin_959532t_9595237tuloCode_9546GDFondoSalsaObjects3Objects = Hashtable.newFrom({"FondoSalsa": gdjs.Escena_32sin_32t_237tuloCode.GDFondoSalsaObjects3});
+gdjs.Escena_32sin_32t_237tuloCode.mapOfGDgdjs_9546Escena_959532sin_959532t_9595237tuloCode_9546GDFondoSalsaClaroObjects3Objects = Hashtable.newFrom({"FondoSalsaClaro": gdjs.Escena_32sin_32t_237tuloCode.GDFondoSalsaClaroObjects3});
 gdjs.Escena_32sin_32t_237tuloCode.eventsList0 = function(runtimeScene) {
+
+{
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+{isConditionTrue_0 = (gdjs.evtTools.common.mod(Math.floor(runtimeScene.getScene().getVariables().getFromIndex(15).getAsNumber() / runtimeScene.getScene().getVariables().getFromIndex(8).getAsNumber()) + gdjs.evtTools.common.mod(runtimeScene.getScene().getVariables().getFromIndex(15).getAsNumber(), runtimeScene.getScene().getVariables().getFromIndex(8).getAsNumber()), 2) == 0);
+}
+if (isConditionTrue_0) {
+gdjs.Escena_32sin_32t_237tuloCode.GDFondoSalsaObjects3.length = 0;
+
+{gdjs.evtTools.object.createObjectOnScene(runtimeScene, gdjs.Escena_32sin_32t_237tuloCode.mapOfGDgdjs_9546Escena_959532sin_959532t_9595237tuloCode_9546GDFondoSalsaObjects3Objects, runtimeScene.getScene().getVariables().getFromIndex(9).getAsNumber() + gdjs.evtTools.common.mod(runtimeScene.getScene().getVariables().getFromIndex(15).getAsNumber(), runtimeScene.getScene().getVariables().getFromIndex(8).getAsNumber()) * 140, runtimeScene.getScene().getVariables().getFromIndex(10).getAsNumber() + Math.floor(runtimeScene.getScene().getVariables().getFromIndex(15).getAsNumber() / runtimeScene.getScene().getVariables().getFromIndex(8).getAsNumber()) * 140, "Tablero");
+}
+}
+
+}
+
+
+{
+
+
+let isConditionTrue_0 = false;
+isConditionTrue_0 = false;
+{isConditionTrue_0 = (gdjs.evtTools.common.mod(Math.floor(runtimeScene.getScene().getVariables().getFromIndex(15).getAsNumber() / runtimeScene.getScene().getVariables().getFromIndex(8).getAsNumber()) + gdjs.evtTools.common.mod(runtimeScene.getScene().getVariables().getFromIndex(15).getAsNumber(), runtimeScene.getScene().getVariables().getFromIndex(8).getAsNumber()), 2) == 1);
+}
+if (isConditionTrue_0) {
+gdjs.Escena_32sin_32t_237tuloCode.GDFondoSalsaClaroObjects3.length = 0;
+
+{gdjs.evtTools.object.createObjectOnScene(runtimeScene, gdjs.Escena_32sin_32t_237tuloCode.mapOfGDgdjs_9546Escena_959532sin_959532t_9595237tuloCode_9546GDFondoSalsaClaroObjects3Objects, runtimeScene.getScene().getVariables().getFromIndex(9).getAsNumber() + gdjs.evtTools.common.mod(runtimeScene.getScene().getVariables().getFromIndex(15).getAsNumber(), runtimeScene.getScene().getVariables().getFromIndex(8).getAsNumber()) * 140, runtimeScene.getScene().getVariables().getFromIndex(10).getAsNumber() + Math.floor(runtimeScene.getScene().getVariables().getFromIndex(15).getAsNumber() / runtimeScene.getScene().getVariables().getFromIndex(8).getAsNumber()) * 140, "Tablero");
+}
+}
+
+}
+
+
+{
+
+
+let isConditionTrue_0 = false;
+{
+{runtimeScene.getScene().getVariables().getFromIndex(15).setNumber(runtimeScene.getScene().getVariables().getFromIndex(15).getAsNumber() + 1);
+}
+}
+
+}
+
 
 };gdjs.Escena_32sin_32t_237tuloCode.eventsList1 = function(runtimeScene) {
 
@@ -59,8 +127,9 @@ if (true)
 }
 {runtimeScene.getScene().getVariables().getFromIndex(17).getChild(runtimeScene.getScene().getVariables().getFromIndex(15).getAsNumber()).setNumber(0);
 }
-{runtimeScene.getScene().getVariables().getFromIndex(15).setNumber(runtimeScene.getScene().getVariables().getFromIndex(15).getAsNumber() + 1);
-}
+
+{ //Subevents: 
+gdjs.Escena_32sin_32t_237tuloCode.eventsList0(runtimeScene);} //Subevents end.
 }
 }
 
@@ -952,11 +1021,11 @@ gdjs.copyArray(runtimeScene.getObjects("mayo"), gdjs.Escena_32sin_32t_237tuloCod
 }
 }
 {for(var i = 0, len = gdjs.Escena_32sin_32t_237tuloCode.GDTextoPuntosObjects1.length ;i < len;++i) {
-    gdjs.Escena_32sin_32t_237tuloCode.GDTextoPuntosObjects1[i].getBehavior("Text").setText("Puntos: " + gdjs.evtTools.common.toString(runtimeScene.getScene().getVariables().getFromIndex(25).getAsNumber()));
+    gdjs.Escena_32sin_32t_237tuloCode.GDTextoPuntosObjects1[i].getBehavior("Text").setText(gdjs.evtTools.common.toString(runtimeScene.getScene().getVariables().getFromIndex(25).getAsNumber()));
 }
 }
 {for(var i = 0, len = gdjs.Escena_32sin_32t_237tuloCode.GDTextoMovsObjects1.length ;i < len;++i) {
-    gdjs.Escena_32sin_32t_237tuloCode.GDTextoMovsObjects1[i].getBehavior("Text").setText("Movimientos: " + gdjs.evtTools.common.toString(runtimeScene.getScene().getVariables().getFromIndex(24).getAsNumber()));
+    gdjs.Escena_32sin_32t_237tuloCode.GDTextoMovsObjects1[i].getBehavior("Text").setText(gdjs.evtTools.common.toString(runtimeScene.getScene().getVariables().getFromIndex(24).getAsNumber()));
 }
 }
 }
@@ -1195,6 +1264,26 @@ gdjs.Escena_32sin_32t_237tuloCode.GDTextoFinObjects2.length = 0;
 gdjs.Escena_32sin_32t_237tuloCode.GDTextoFinObjects3.length = 0;
 gdjs.Escena_32sin_32t_237tuloCode.GDTextoFinObjects4.length = 0;
 gdjs.Escena_32sin_32t_237tuloCode.GDTextoFinObjects5.length = 0;
+gdjs.Escena_32sin_32t_237tuloCode.GDFondoMaderaObjects1.length = 0;
+gdjs.Escena_32sin_32t_237tuloCode.GDFondoMaderaObjects2.length = 0;
+gdjs.Escena_32sin_32t_237tuloCode.GDFondoMaderaObjects3.length = 0;
+gdjs.Escena_32sin_32t_237tuloCode.GDFondoMaderaObjects4.length = 0;
+gdjs.Escena_32sin_32t_237tuloCode.GDFondoMaderaObjects5.length = 0;
+gdjs.Escena_32sin_32t_237tuloCode.GDFondoSalsaObjects1.length = 0;
+gdjs.Escena_32sin_32t_237tuloCode.GDFondoSalsaObjects2.length = 0;
+gdjs.Escena_32sin_32t_237tuloCode.GDFondoSalsaObjects3.length = 0;
+gdjs.Escena_32sin_32t_237tuloCode.GDFondoSalsaObjects4.length = 0;
+gdjs.Escena_32sin_32t_237tuloCode.GDFondoSalsaObjects5.length = 0;
+gdjs.Escena_32sin_32t_237tuloCode.GDFondoSalsaClaroObjects1.length = 0;
+gdjs.Escena_32sin_32t_237tuloCode.GDFondoSalsaClaroObjects2.length = 0;
+gdjs.Escena_32sin_32t_237tuloCode.GDFondoSalsaClaroObjects3.length = 0;
+gdjs.Escena_32sin_32t_237tuloCode.GDFondoSalsaClaroObjects4.length = 0;
+gdjs.Escena_32sin_32t_237tuloCode.GDFondoSalsaClaroObjects5.length = 0;
+gdjs.Escena_32sin_32t_237tuloCode.GDmarkerObjects1.length = 0;
+gdjs.Escena_32sin_32t_237tuloCode.GDmarkerObjects2.length = 0;
+gdjs.Escena_32sin_32t_237tuloCode.GDmarkerObjects3.length = 0;
+gdjs.Escena_32sin_32t_237tuloCode.GDmarkerObjects4.length = 0;
+gdjs.Escena_32sin_32t_237tuloCode.GDmarkerObjects5.length = 0;
 
 gdjs.Escena_32sin_32t_237tuloCode.eventsList13(runtimeScene);
 gdjs.Escena_32sin_32t_237tuloCode.GDmayoObjects1.length = 0;
@@ -1217,6 +1306,26 @@ gdjs.Escena_32sin_32t_237tuloCode.GDTextoFinObjects2.length = 0;
 gdjs.Escena_32sin_32t_237tuloCode.GDTextoFinObjects3.length = 0;
 gdjs.Escena_32sin_32t_237tuloCode.GDTextoFinObjects4.length = 0;
 gdjs.Escena_32sin_32t_237tuloCode.GDTextoFinObjects5.length = 0;
+gdjs.Escena_32sin_32t_237tuloCode.GDFondoMaderaObjects1.length = 0;
+gdjs.Escena_32sin_32t_237tuloCode.GDFondoMaderaObjects2.length = 0;
+gdjs.Escena_32sin_32t_237tuloCode.GDFondoMaderaObjects3.length = 0;
+gdjs.Escena_32sin_32t_237tuloCode.GDFondoMaderaObjects4.length = 0;
+gdjs.Escena_32sin_32t_237tuloCode.GDFondoMaderaObjects5.length = 0;
+gdjs.Escena_32sin_32t_237tuloCode.GDFondoSalsaObjects1.length = 0;
+gdjs.Escena_32sin_32t_237tuloCode.GDFondoSalsaObjects2.length = 0;
+gdjs.Escena_32sin_32t_237tuloCode.GDFondoSalsaObjects3.length = 0;
+gdjs.Escena_32sin_32t_237tuloCode.GDFondoSalsaObjects4.length = 0;
+gdjs.Escena_32sin_32t_237tuloCode.GDFondoSalsaObjects5.length = 0;
+gdjs.Escena_32sin_32t_237tuloCode.GDFondoSalsaClaroObjects1.length = 0;
+gdjs.Escena_32sin_32t_237tuloCode.GDFondoSalsaClaroObjects2.length = 0;
+gdjs.Escena_32sin_32t_237tuloCode.GDFondoSalsaClaroObjects3.length = 0;
+gdjs.Escena_32sin_32t_237tuloCode.GDFondoSalsaClaroObjects4.length = 0;
+gdjs.Escena_32sin_32t_237tuloCode.GDFondoSalsaClaroObjects5.length = 0;
+gdjs.Escena_32sin_32t_237tuloCode.GDmarkerObjects1.length = 0;
+gdjs.Escena_32sin_32t_237tuloCode.GDmarkerObjects2.length = 0;
+gdjs.Escena_32sin_32t_237tuloCode.GDmarkerObjects3.length = 0;
+gdjs.Escena_32sin_32t_237tuloCode.GDmarkerObjects4.length = 0;
+gdjs.Escena_32sin_32t_237tuloCode.GDmarkerObjects5.length = 0;
 
 
 return;
